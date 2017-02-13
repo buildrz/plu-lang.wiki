@@ -1,0 +1,66 @@
+# Description du type
+
+# Opérateurs utilisables avec Hauteur Maximale
+## En cas de croisement bonus de hauteur de X% sur Y mètres (In case of crossroads height bonus of X% over Y meters)
+En cas de parcelle situé à l'angle de deux voies, un bonus de hauteur de X% peut être accordé sur une longueur de Y mètres autour de l'angle de la parcelle.
+
+Type d'opérateur: Unaire
+
+Type de sortie: Hauteur Maximale
+
+Paramètres obligatoires: 
+* Bonus de hauteur (<1), Nombre, anglais: heightBonus
+* Distance depuis le coin (m), Nombre, anglais: radiusAroundCorner
+
+Paramètres optionnels: RAS
+
+## En cas de croisement prendre la voie la plus avantageuse sur X mètres (In case of crossroads  advantageous height over X meters)
+En cas de parcelle situé à l'angle de deux voies, la hauteur définie sur la voie la plus large peut être appliquée sur la voie la moins large sur une longueur de X mètres.
+
+Type d'opérateur: Unaire
+
+Type de sortie: Hauteur Maximale
+
+Paramètres obligatoires: 
+* Distance depuis le coin, Nombre, anglais: distanceFromAngle
+
+Paramètres optionnels: RAS
+
+## Somme de liste
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#somme-de-liste-list-sum
+
+## Minimum de la liste
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#minimum-de-la-liste
+
+## Maximum de la liste
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#maximum-de-la-liste
+
+## +
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#
+
+## -
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-
+
+## /
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-1
+
+## *
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-2
+
+## <
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-3
+
+## >
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-4
+
+## <=
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-5
+
+## >=
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-6
+
+## =
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-7
+
+## ≠
+https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-8
