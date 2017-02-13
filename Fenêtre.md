@@ -5,7 +5,7 @@ Une fenêtre.
 ## A une vue directe (Has direct view)
 La fenêtre a des vues directes sur une des parcelles voisines 
 
-![](https://github.com/buildrz/plu-lang/blob/master/doc/Vue%20directe.png)
+![](img/Vue%20directe.png)
 
 Type d'opérateur: Unaire
 
