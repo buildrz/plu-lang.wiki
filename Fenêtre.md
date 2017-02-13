@@ -5,7 +5,7 @@ Une fenêtre.
 ## A une vue directe (Has direct view)
 La fenêtre a des vues directes sur une des parcelles voisines 
 
-![](https://github.com/QuelleVille/plu-rules-editor/blob/master/doc/Vue%20directe.png)
+![](https://github.com/buildrz/plu-lang/blob/master/doc/Vue%20directe.png)
 
 Type d'opérateur: Unaire
 
@@ -27,7 +27,7 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: RAS
 
 ## Hauteur Maximale
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#hauteur-maximale
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#hauteur-maximale
 
 ## Hauteur Minimale
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#hauteur-minimale
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#hauteur-minimale

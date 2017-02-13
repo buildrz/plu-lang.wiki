@@ -27,40 +27,40 @@ Paramètres obligatoires:
 Paramètres optionnels: RAS
 
 ## Somme de liste
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#somme-de-liste-list-sum
+https://github.com/buildrz/plu-lang/wiki/Nombre#somme-de-liste-list-sum
 
 ## Minimum de la liste
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#minimum-de-la-liste
+https://github.com/buildrz/plu-lang/wiki/Nombre#minimum-de-la-liste
 
 ## Maximum de la liste
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#maximum-de-la-liste
+https://github.com/buildrz/plu-lang/wiki/Nombre#maximum-de-la-liste
 
 ## +
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#
+https://github.com/buildrz/plu-lang/wiki/Nombre#
 
 ## -
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-
+https://github.com/buildrz/plu-lang/wiki/Nombre#-
 
 ## /
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-1
+https://github.com/buildrz/plu-lang/wiki/Nombre#-1
 
 ## *
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-2
+https://github.com/buildrz/plu-lang/wiki/Nombre#-2
 
 ## <
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-3
+https://github.com/buildrz/plu-lang/wiki/Nombre#-3
 
 ## >
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-4
+https://github.com/buildrz/plu-lang/wiki/Nombre#-4
 
 ## <=
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-5
+https://github.com/buildrz/plu-lang/wiki/Nombre#-5
 
 ## >=
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-6
+https://github.com/buildrz/plu-lang/wiki/Nombre#-6
 
 ## =
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-7
+https://github.com/buildrz/plu-lang/wiki/Nombre#-7
 
 ## ≠
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-8
+https://github.com/buildrz/plu-lang/wiki/Nombre#-8

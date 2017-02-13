@@ -33,25 +33,25 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: RAS
 
 ## A des fenêtres avec vue directe
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#a-des-fen%C3%AAtres-avec-vue-directe
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#a-des-fen%C3%AAtres-avec-vue-directe
 
 ## A des baies principales
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#a-des-baies-principales-main-window
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#a-des-baies-principales-main-window
 
 ## Empreinte
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#empreinte
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#empreinte
 
 ## Hauteur minimale
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#hauteur-minimale
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#hauteur-minimale
 
 ## Hauteur Maximale
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#hauteur-maximale
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#hauteur-maximale
 
 ## Liste des fenêtres sur les façades
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#liste-des-fen%C3%AAtres-sur-les-fa%C3%A7ades
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#liste-des-fen%C3%AAtres-sur-les-fa%C3%A7ades
 
 ## Présence de fenêtres sur les façades
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#pr%C3%A9sence-de-fen%C3%AAtres-sur-les-fa%C3%A7ades
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#pr%C3%A9sence-de-fen%C3%AAtres-sur-les-fa%C3%A7ades
 
 ## S'inscrit dans les héberges
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#sinscrit-dans-les-h%C3%A9berges-de-follows-side-wall-shape
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#sinscrit-dans-les-h%C3%A9berges-de-follows-side-wall-shape

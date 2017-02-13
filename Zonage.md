@@ -32,7 +32,7 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: RAS
 
 ## =
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-7
+https://github.com/buildrz/plu-lang/wiki/Nombre#-7
 
 ## ≠
-https://github.com/QuelleVille/plu-rules-editor/wiki/Nombre#-8
+https://github.com/buildrz/plu-lang/wiki/Nombre#-8

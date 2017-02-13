@@ -19,7 +19,7 @@ Tous les bâtiments nouveaux sur la parcelle. (Les bâtiments existants ne font 
 ## Limitation taille des saillies (Balcony size limits)
 Renvoie vrai si les balcons du bâtiment ne dépassent pas une hauteur minimale et une profondeur maximale définies en paramètre (et eventuellement une longueur maximale)
 
-![_Image manquante_](https://github.com/QuelleVille/plu-rules-editor/blob/master/doc/Limitation%20taille%20balcon.png)
+![_Image manquante_](https://github.com/buildrz/plu-lang/blob/master/doc/Limitation%20taille%20balcon.png)
 
 Type d'opérateur: unaire
 
@@ -111,7 +111,7 @@ Paramètres optionnels: RAS
 ## Hauteur à l'égout de toiture (Height at Roof drain)
 La hauteur à l'égout de toiture du bâtiment.
 
-![Image manquante](https://github.com/QuelleVille/plu-rules-editor/blob/master/doc/Hauteur%20%D0%95%20l'%D0%92gout%20de%20toiture.png)
+![Image manquante](https://github.com/buildrz/plu-lang/blob/master/doc/Hauteur%20%D0%95%20l'%D0%92gout%20de%20toiture.png)
 
 Type d'opérateur: Unaire
 
@@ -128,7 +128,7 @@ Paramètres optionnels: RAS
 ## Hauteur sur X% de façade = Y. Hauteur sur le reste de la façade = Z (Height on X% of edge = Y. Height on rest of edge = Z)
 La hauteur du bâtiment à construire ne dépasse pas Ym sur X% de la/les façades et Zm sur le reste de la/les façades.
 
-![_Image manquante_](https://github.com/QuelleVille/plu-rules-editor/blob/master/doc/Hauteur%20sur%20X%25%20de%20fa%D0%97ade%20%3D%20Ym%20et%20sur%20Z%25%20de%20fa%D0%97ade%20%3D%20Wm.png)
+![_Image manquante_](https://github.com/buildrz/plu-lang/blob/master/doc/Hauteur%20sur%20X%25%20de%20fa%D0%97ade%20%3D%20Ym%20et%20sur%20Z%25%20de%20fa%D0%97ade%20%3D%20Wm.png)
 
 Type d'opérateur: Unaire
 
@@ -146,7 +146,7 @@ Paramètres optionnels: RAS
 ## Calcul de la hauteur par sections pour terrain en pente (Height computation for parcels with a slope)
 Calcul spécifique de hauteur. Lorsque le terrain est en pente, les façades des bâtiments sont divisées en sections égales n’excédant pas X mètres de longueur et la hauteur est prise au milieu de chacune d’elles. Dans les cas d’une façade ayant une longueur inférieure à X m, la hauteur est mesurée au milieu de ladite façade.
 
-![](https://github.com/QuelleVille/plu-rules-editor/blob/master/doc/hauteurPourTerrainEnPente.png)
+![](https://github.com/buildrz/plu-lang/blob/master/doc/hauteurPourTerrainEnPente.png)
 
 Type d'opérateur: Unaire
 
@@ -461,7 +461,7 @@ Le retrait est la distance orthogonale entre le pan coupé et le coin.
 La longueur est la longueur de la façade correspondant au pan coupé. 
 Attention: L'un parmi le retrait minimal ou la longueur minimale doit être renseigné. 
 
-![](https://github.com/QuelleVille/plu-rules-editor/blob/master/doc/Pan%20coup%D0%92.png)
+![](https://github.com/buildrz/plu-lang/blob/master/doc/Pan%20coup%D0%92.png)
 
 Type d'opérateur: Unaire
 

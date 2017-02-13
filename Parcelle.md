@@ -215,7 +215,7 @@ Paramètres optionnels: RAS
 Pour le calcul d'espaces verts, il peut arriver qu'une pondération soit présente. Pour les dalles, le coefficient 1 est à appliquer aux dalles dont la profondeur est au moins la profondeur 1 et le coefficient 2 est à appliquer aux dalles dont la profondeur est au moins la profondeur 2. EV complexe limite = W%, coefficient pleine terre = X, coefficient toit végétalisé = Y, coefficient pour les façades végétalisées = Z, coefficient sur dalle = T.
 Les dalles sont à classer de la plus profonde à la moins profonde.
 
-![_Image manquante_](https://github.com/QuelleVille/plu-rules-editor/blob/master/doc/Limite%20complexe%20d'espaces%20verts.png)
+![_Image manquante_](https://github.com/buildrz/plu-lang/blob/master/doc/Limite%20complexe%20d'espaces%20verts.png)
 
 Type d'opérateur: Unaire
 
@@ -304,34 +304,34 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: RAS
 
 ## Superficie
-https://github.com/QuelleVille/plu-rules-editor/wiki/Surface#superficie
+https://github.com/buildrz/plu-lang/wiki/Surface#superficie
 
 ## Contient
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#contient
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#contient
 
 ## Différence
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#diff%C3%A9rence
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#diff%C3%A9rence
 
 ## Distance orthogonale maximale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-maximale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-maximale
 
 ## Distance orthogonale minimale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-minimale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-minimale
 
 ## Distance linéaire maximale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-maximale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-maximale
 
 ## Distance linéaire minimale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-minimale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-minimale
 
 ## Intersecte
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#intersecte
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#intersecte
 
 ## Intersection
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#intersection
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#intersection
 
 ## Projection
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#projection
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#projection
 
 ## Union
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#union	
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#union	

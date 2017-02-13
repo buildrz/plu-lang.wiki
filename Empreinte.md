@@ -290,40 +290,40 @@ Paramètres optionnels:
 *  Distance minimale inter-bâtiments en présence de fenêtres sur 2 façades sur 2, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin']
 
 ## Hauteur maximale (Height max)
-https://github.com/QuelleVille/plu-rules-editor/wiki/B%C3%A2timent#hauteur-maximale-height-max
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#hauteur-maximale-height-max
 
 ## Superficie
-https://github.com/QuelleVille/plu-rules-editor/wiki/Surface#superficie
+https://github.com/buildrz/plu-lang/wiki/Surface#superficie
 
 ## Contient
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#contient
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#contient
 
 ## Différence
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#diff%C3%A9rence
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#diff%C3%A9rence
 
 ## Distance orthogonale maximale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-maximale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-maximale
 
 ## Distance orthogonale minimale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-minimale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-orthogonale-minimale
 
 ## Distance linéaire maximale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-maximale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-maximale
 
 ## Distance linéaire minimale
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-minimale
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#distance-lin%C3%A9aire-minimale
 
 ## Intersecte
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#intersecte
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#intersecte
 
 ## Intersection
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#intersection
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#intersection
 
 ## Projection
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#projection
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#projection
 
 ## Union
-https://github.com/QuelleVille/plu-rules-editor/wiki/Objet-g%C3%A9om%C3%A9trique#union	
+https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#union	
 
 ## Distance orthogonale minimale jusqu'au centre de la façade (Min orthogonal distance to edge center)
-https://github.com/QuelleVille/plu-rules-editor/wiki/Fa%C3%A7ade#distance-orthogonale-minimale-jusquau-centre-de-la-fa%C3%A7ade-min-orthogonal-distance-to-edge-center
+https://github.com/buildrz/plu-lang/wiki/Fa%C3%A7ade#distance-orthogonale-minimale-jusquau-centre-de-la-fa%C3%A7ade-min-orthogonal-distance-to-edge-center
