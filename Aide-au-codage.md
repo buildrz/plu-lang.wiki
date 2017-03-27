@@ -9,7 +9,8 @@ On précise par rapport à quoi le bâtiment "est derrière un autre bâtiment"
 ["and",["isEqual",["proportionOfNew","thisBuilding",1,0,1,0,0,null,null,1,null],["NO_OPERATOR",0]],["isEmpty",["listFilter",["edges",["footprint","thisBuilding",null,null,null]],["and",["intersects","element",["parcelBorderByType","thisParcel",0,1,1,null]],["isSuperior",["maxHeight","element"],["NO_OPERATOR",4]]]]]]
 
 Le morceau de règle traduit est "les constructions ne sont pas destinées à l'habitation, à l'industrie ou aux bureaux et leur hauteur maximum ne dépasse pas 4 m en limite de propriété."
-Pour l'utilisation d'un Tel que, faisant référence à l'élément au dessus on utilise "élément"
+
+Pour l'utilisation d'un Tel que, faisant référence à l'élément au dessus on utilise "élément".
 
 ## Utilisation et rédaction d'un gabarit partant de certaines bordures
 ["allOf",["parcelBorderByType","thisParcel",0,1,1,null],["or",["isEqualOrChild",["neighboringParcelZoning","element"],["aZoning","aZoneToBe","UC"]],["isUnderMaximalEnvelope","thisBuilding","element","[0;0][longueurParcelle;longueurParcelle]",null,null,null]]]
