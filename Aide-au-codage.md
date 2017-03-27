@@ -15,4 +15,6 @@ Pour l'utilisation d'un Tel que, faisant référence à l'élément au dessus on
 ## Utilisation et rédaction d'un gabarit partant de certaines bordures
 ["allOf",["parcelBorderByType","thisParcel",0,1,1,null],["or",["isEqualOrChild",["neighboringParcelZoning","element"],["aZoning","aZoneToBe","UC"]],["isUnderMaximalEnvelope","thisBuilding","element","[0;0][longueurParcelle;longueurParcelle]",null,null,null]]]
 
-Le morceau de règle traduit est "Tout point du bâtiment est à une distance supérieur ou égale à sa hauteur des bordures ne séparant pas la parcelle d'une parcelle de la zone UC"
+Le morceau de règle traduit est "Tout point du bâtiment est à une distance supérieur ou égale à sa hauteur des bordures ne séparant pas la parcelle d'une parcelle de la zone UC". 
+
+La gestion de la règle se fait bordure par bordure, ici on teste bordure par bordure si de l'autre coté il y a une zone UC derrière, et si ce n'est pas le cas on impose d'être en dessous du gabarit.
