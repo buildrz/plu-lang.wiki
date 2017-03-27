@@ -1,1 +1,1 @@
-#Règles classiques
+# Règles classiques
