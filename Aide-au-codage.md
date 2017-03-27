@@ -1,1 +1,1 @@
-test
+#Règles classiques
