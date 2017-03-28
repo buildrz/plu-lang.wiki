@@ -505,6 +505,16 @@ Paramètres obligatoires (au moins un):
 Paramètres optionnels:
 * logement social, Booléen, anglais: public housing
 
+## Nombre de logements
+Renvoie le nombre de logements du ou des bâtiments 
+
+Type d'opérateur: Unaire
+
+Type de sortie: Nombre
+
+Paramètres optionnels:
+* logement social uniquement, Booléen, anglais: public housing only
+
 ## Surface de plancher (Floor area)
 Calculée à partir de la surface de l'empreinte, le nombre d'étages et les coefficients "coefficient SdP/SHOB" et "coefficient de rendement de plan" renseignés dans le bilan
 
