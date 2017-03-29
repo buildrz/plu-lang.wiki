@@ -1,6 +1,6 @@
 # Objets du type Bâtiment
 ### Bâtiment courant (aka Ce Bâtiment)
-Bâtiment surlequel les règles sont vérifiées (certaines règles nécissitent les autres bâtiments pour être vérifiées, d'où l'existance des listes).
+Bâtiment sur lequel les règles sont vérifiées (certaines règles nécessitent les autres bâtiments pour être vérifiées, d'où l’existence des listes).
 
 ## Listes:
 ### Bâtiments (Buildings)
@@ -162,7 +162,7 @@ Paramètres optionnels: RAS
 ## Est en dessous du gabarit (Is under maximal envelope)
 Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit)
 Ligne servant d'origine au gabarit: il faut choisir une des variables de la liste: 
-Séquence de points: liste de pairs de coordonées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: 
+Séquence de points: liste de pairs de coordonnées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: 
 
 Type d'opérateur: Unaire
 
