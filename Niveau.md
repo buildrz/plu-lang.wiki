@@ -15,6 +15,26 @@ Paramètres obligatoires: RAS
 
 Paramètres optionnels: RAS
 
+## Niveaux (liste)
+
+**Anglais: Levels**
+
+Liste d'étages du bâtiment, comme avant, le RDC est l'étage 0. Le groupe d'étage pris contient les étages extrêmes. 
+
+
+ ...
+
+Type d'opérateur: Unaire
+
+Type de sortie: Liste
+
+Paramètres obligatoires: RAS
+
+Paramètres optionnels: 
+* Le numéro de l'étage le plus bas pris en compte, Fonction, Variables: ['numDernierNiveau']
+
+* Le numéro de l'étage le plus haut pris en compte, Fonction, Variables: ['numDernierNiveau']
+
 ## Hauteur minimale
 https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#hauteur-minimale
 
