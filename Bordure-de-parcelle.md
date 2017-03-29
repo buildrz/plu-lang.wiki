@@ -88,6 +88,9 @@ https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#intersecte
 ## Intersection
 https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#intersection
 
+## Longueur alignée
+https://github.com/buildrz/plu-lang/wiki/Empreinte#est-align%C3%A9-is-aligned
+
 ## Projection
 https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#projection
 
