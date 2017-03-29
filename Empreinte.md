@@ -134,7 +134,7 @@ Type d'opérateur: Binaire
 
 Accepte des listes en operand
 
-Autres types utilisables avec cet opérateur: Bordure
+Autres types utilisables avec cet opérateur: Bordure, ligne, prescription graphique linéaire, façade
 
 Type de sortie: Nombre
 
