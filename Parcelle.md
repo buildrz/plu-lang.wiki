@@ -195,7 +195,7 @@ Type d'opérateur: Unaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* X - Proportion minimale d'espace verts, Fonction,Variables: [proportionDeParcelleNonConstruite], anglais: vegetationAreaMinProportion
+* X - Proportion minimale d'espace verts, Fonction, Variables: [proportionDeParcelleNonConstruite], anglais: vegetationAreaMinProportion
 
 Paramètres optionnels: RAS
 
@@ -207,7 +207,7 @@ Type d'opérateur: Unaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* X - Proportion minimale d'espace verts plantés en pleine terre, Nombre, anglais: permeableSoilCoefficient
+* X - Proportion minimale d'espace verts plantés en pleine terre, Fonction, Variables: [proportionDeParcelleNonConstruite], anglais: permeableSoilCoefficient
 
 Paramètres optionnels: RAS
 
@@ -222,7 +222,7 @@ Type d'opérateur: Unaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* W - Proportion minimale d'espace verts, Nombre entre 0 et 1, anglais: vegetationAreaMinProportion
+* W - Proportion minimale d'espace verts, Fonction, Variables: [proportionDeParcelleNonConstruite], anglais: vegetationAreaMinProportion
 * X - Coefficient à appliquer aux plantations en pleine terre, Nombre, anglais: permeableSoilCoefficient
 * Y - coefficient à appliquer aux toits végétalisés, Nombre, anglais: roofVegetationCoefficient
 * Z - coefficient à appliquer aux murs végétalisés, Nombre, 
