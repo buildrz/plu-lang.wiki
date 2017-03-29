@@ -195,7 +195,7 @@ Type d'opérateur: Unaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* X - Proportion minimale d'espace verts, Nombre, anglais: vegetationAreaMinProportion
+* X - Proportion minimale d'espace verts, Fonction,Variables: [proportionDeParcelleNonConstruite], anglais: vegetationAreaMinProportion
 
 Paramètres optionnels: RAS
 
