@@ -207,9 +207,9 @@ Paramètres obligatoires:
 Paramètres optionnels: RAS
 
 ## Est en dessous du gabarit circulaire (Is under circular maximal envelope)
-Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit). A la différence de "Est en dessous du gabarit" les differents point de coordonnés sont reliés par des portions de cercle et non pas des droites.
+Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit). A la différence de "Est en dessous du gabarit" les différents point de coordonnés sont reliés par des portions de cercle et non pas des droites.
 Ligne servant d'origine au gabarit: il faut choisir une des variables de la liste: 
-Séquence de points: liste de pairs de coordonées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: 
+Séquence de points: liste de pairs de coordonnées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: 
 Rare, vu seulement à Paris.
 
 Type d'opérateur: Unaire
@@ -217,8 +217,8 @@ Type d'opérateur: Unaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* ligne servant d'origine au gabarit, Fonction, Variables: ['element', 'frontBorder', 'sideBorder','backBorder', 'roadAxis', 'oppositeBorder', A FINIR], anglais: envelopeOrigin 
-* coordinates, Coordinates, Variables: ['hMax', 'longueurParcelle', A FINIR], anglais: envelopeCoordinates
+* ligne servant d'origine au gabarit, Fonction, Variables: ['element', 'frontBorder', 'sideBorder','backBorder', 'roadAxis', 'oppositeBorder'], anglais: envelopeOrigin 
+* coordinates, Coordinates, Variables: ['hFaitage', 'longueurParcelle'], anglais: envelopeCoordinates
 
 Paramètres optionnels: RAS
 
@@ -231,15 +231,15 @@ Type de sortie: Booléen
 
 Paramètres obligatoires: 
 * le gabarit, Gabarit
-* ligne servant d'origine au gabarit, Fonction, Variables: ['Element', A FINIR], anglais: envelopeOrigin 
-* coordinates, Coordinates, Variables: ['hMax', 'longueurParcelle', A FINIR], anglais: envelopeCoordinates
+* ligne servant d'origine au gabarit, Fonction, Variables: ['element', 'frontBorder', 'sideBorder','backBorder', 'roadAxis', 'oppositeBorder'], anglais: envelopeOrigin 
+* coordinates, Coordinates, Variables: ['hFaitage', 'longueurParcelle',], anglais: envelopeCoordinates
 
 Paramètres optionnels: RAS
 
 ## Est en dessous du gabarit issu de prescription graphique (Is under maximal envelope defined by graph. presc)
 Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit)
 Ligne servant d'origine au gabarit: il faut choisir une des variables de la liste: 
-Séquence de points: liste de pairs de coordonées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: 
+Séquence de points: liste de pairs de coordonnées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: 
 
 Type d'opérateur: Binaire
 
@@ -248,8 +248,8 @@ Autres types utilisables avec cet opérateur: prescription graphique linéaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* ligne servant d'origine au gabarit, Fonction, Variables: ['linearRequirement'], anglais: envelopeOrigin 
-* coordinates, Coordinates, Variables: ['hMax', 'longueurParcelle', 'donneeNumUn', 'donneeNumDeux'], anglais: envelopeCoordinates
+* ligne servant d'origine au gabarit, Fonction, Variables: ['linearRequirement','surfacerequirement'], anglais: envelopeOrigin 
+* coordinates, Coordinates, Variables: ['hFaitage','hEgout', 'longueurParcelle', 'donneeNumUn', 'donneeNumDeux'], anglais: envelopeCoordinates
 
 Paramètres optionnels: RAS
 
