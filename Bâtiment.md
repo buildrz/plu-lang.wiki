@@ -169,12 +169,15 @@ Type d'opérateur: Unaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* ligne servant d'origine au gabarit, Fonction, Variables: ['Element', A FINIR], anglais: envelopeOrigin 
-* coordinates, Coordinates, Variables: ['hMax', 'longueurParcelle', A FINIR], anglais: envelopeCoordinates
+* ligne servant d'origine au gabarit, Fonction, Variables: ['Element', 'frontBorder', 'sideBorder', 'backBorder', 'sideAndBackBorder', 'roadAxis', 'oppositeBorder'], anglais: envelopeOrigin 
+* coordinates, Coordinates, Variables: ['hFaitage','hEgout' , 'longueurParcelle', 'dAlignementOppose'], anglais: envelopeCoordinates
 
-Paramètres optionnels: RAS
+Paramètres optionnels: 
+* Distance autour du coin avec bonus de hauteur, Nombre, anglais: distance from corner with height bonus
+* coordinates, Coordinates, Variables: ['hFaitage','hEgout' , 'longueurParcelle', 'dAlignementOppose'], anglais: envelopeCoordinates
 
-exemple : ["isUnderMaximalEnvelope","thisBuilding","frontBorder","[0;0][0;hFaitage-3][3;hFaitage][longueurParcelle; hFaitage] "]
+exemple : ["isUnderMaximalEnvelope","thisBuilding","frontBorder","[0;0][0;hFaitage-3][3;hFaitage][longueurParcelle; hFaitage] ",null,null,null]
+Attention, ici, on interdit totalement au bâtiment de passer entre ce point et le suivant. Dans ce cas, par exemple on interdit de passer au point de passer entre [0;0] et [0;hFaitage-3], ce qui empêche la création de balcons.
 
 ## Est en dessous hFacade&hPlafond defini par presc graph Ivry (Is under facade and ceiling height given by graph reqs Ivry)
 Règle rare Ivry
