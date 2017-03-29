@@ -477,22 +477,6 @@ Paramètres optionnels (au moins un):
 * longueur minimale (L), Nombre, anglais: minLength
 * longueur maximale (L), Nombre, anglais: maxLength //très rarement utilisé
 
-## Angle de 90° dans le pan coupé (Inverse chamfered corner)
-Rare. VU seulement à Ivry
-Le pan coupé a un angle rentrant de 90° au niveau du pan coupé (cf image précédente). 
-Se paramètrise de la même manière qu'un pan coupé.
-
-Type d'opérateur: Unaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels (au moins un): 
-* retrait minimal, Nombre, anglais: minSetback
-* longueur minimale, Nombre, anglais: minLength
-* longueur maximale, Nombre, anglais: maxLength
-
 ## Proportion de : logement, logement social, commerce, bureaux (Proportion of: housing, public housing, commerce, offices)
 Part de chaque affectation (logement, logement social, bureaux, commerce) dans un bâtiment/liste de bâtiments. Remarque: si "logement" est coché, rien ne sert de cocher également "logement social", celà ne changerait rien. Si deux critères sont cochés, le nombre renvoyé est la somme des deux proportions. 
 
