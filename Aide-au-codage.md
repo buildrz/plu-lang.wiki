@@ -19,6 +19,13 @@ Le morceau de règle traduit est "Tout point du bâtiment est à une distance su
 
 La gestion de la règle se fait bordure par bordure, ici on teste bordure par bordure si de l'autre coté il y a une zone UC derrière, et si ce n'est pas le cas on impose d'être en dessous du gabarit.
 
+## Gestion des bandes de constructibilité
+["and",["isInferiorOrEqual",["maxHeight",["partOfThisBuildingInSurface",["constructibilityBands","thisParcel",20,null,null,null]]],["NO_OPERATOR",27]],["isInferiorOrEqual",["maxHeight",["partOfThisBuildingInSurface",["constructibilityBands","thisParcel",null,20,null,null]]],["NO_OPERATOR",10]]]
+Les bâtiments ou parties de bâtiments situé à moins de 20 mètres de la bordure peuvent avoir une hauteur allant jusqu'à 27m. Sur le reste des parcelles,la hauteur est limitée à 10 mètres.
+
+Attention, on note l'usage "Partie du bâtiment courant située dans la surface" pour gérer le bâtiment par partie. Il ne faut pas oublier que le bâtiment peut être situé de part et d'autre de cette bande de constructibilité.
+
 # Questions fréquentes
 
-## Comment lier différents éléments d'une même règle
+## Comment lier différents éléments d'une même règle ?
+Tout les éléments doivent être liés entre eux par des ET. 
