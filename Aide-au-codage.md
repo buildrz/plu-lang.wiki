@@ -21,6 +21,7 @@ La gestion de la règle se fait bordure par bordure, ici on teste bordure par bo
 
 ## Gestion des bandes de constructibilité
 ["and",["isInferiorOrEqual",["maxHeight",["partOfThisBuildingInSurface",["constructibilityBands","thisParcel",20,null,null,null]]],["NO_OPERATOR",27]],["isInferiorOrEqual",["maxHeight",["partOfThisBuildingInSurface",["constructibilityBands","thisParcel",null,20,null,null]]],["NO_OPERATOR",10]]]
+
 Les bâtiments ou parties de bâtiments situé à moins de 20 mètres de la bordure peuvent avoir une hauteur allant jusqu'à 27m. Sur le reste des parcelles,la hauteur est limitée à 10 mètres.
 
 Attention, on note l'usage "Partie du bâtiment courant située dans la surface" pour gérer le bâtiment par partie. Il ne faut pas oublier que le bâtiment peut être situé de part et d'autre de cette bande de constructibilité.
