@@ -39,10 +39,7 @@ Les trois types d'organisations de parkings représentent les manières d'organi
 
 ![](https://github.com/buildrz/plu-lang/blob/master/parking2.jpg?raw=true)
 
-Pour l'utilisation des paramètres de prise en compte de la surface d'un usage, on on considère le graphique ci dessus.
-Il représente le cas où il est demandé : "Il faut deux places de parking plus une par tranche entière de 50m² de surface plancher"
-Le first step est le nombre initial de place (ici donc 2) et le Default step est le nombre de places à rajouter par tranche de 50m² (ici une place). 
-Attention, si la règle indiquait "Il faut deux places de parking plus une par tranche entamée de 50m² de surface plancher", il faudrait prendre un first step de 3 car à partir du premier centimètre carré, il faut créer une place.*
+Pour l'utilisation des paramètres de prise en compte de la surface d'un usage, on on considère le graphique ci dessus. Le firstStep est la première surface mais est par défaut égale à DefaultStep qui est le pas d'ajout de place par défaut.
 
 ## Logement et logement social
 
