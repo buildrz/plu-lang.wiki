@@ -5,6 +5,8 @@ Ici le but est d'obtenir en sorti deux éléments :
 - un critère de positionnement 
 - un nombre de places devant être crées
 
+Chacun des différents paramètres est optionnel, et en cas de non remplissage prendra des valeurs par défaut.
+
 # Format 
 
 ![](https://github.com/buildrz/plu-lang/blob/master/tableau%20parking%201.jpg?raw=true)
@@ -19,4 +21,22 @@ Cette section permet de paramétrer les proportions de autorisées pour la posit
 
 ![](https://github.com/buildrz/plu-lang/blob/master/parking%201.jpg?raw=true)
 
-Les quatres premières valeurs sont celles représentées sur le schéma ci-dessus.
+Les quatre premières valeurs sont celles représentées sur le schéma ci-dessus. Elles permettent de définir les pentes autorisées pour l'entrée dans le parking.
+
+![](https://github.com/buildrz/plu-lang/blob/master/parking3.jpg?raw=true)
+
+La cinquième valeur est le rayon de courbure en cas de descente (ou montée dans le cas d'un parking en hauteur) en virage. 
+
+## Dimensions de la place voiture
+
+Cette section contient les information internes au parking lui-même. 
+La longueur et la largeur minimales de la place indiquent les dimensions de la place de parking proprement dite. 
+Le dégagement est la longueur à laisser libre pour permettre la sortie du véhicule.
+
+Les trois types d'organisations de parkings représentent les manières d'organiser les places dans un parking. 
+
+## Nombre de places de voitures par m² de SP
+
+![](https://github.com/buildrz/plu-lang/blob/master/parking2.jpg?raw=true)
+
+Pou l'utili
