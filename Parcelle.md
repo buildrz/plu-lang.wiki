@@ -162,9 +162,31 @@ Paramètres obligatoires:
 Paramètres optionnels (au moins un):
 * Seulement pour les angles aigus, Booléen, anglais: Only for acute angles
 
-
 ## Coefficient d'emprise au sol (CES) (Lot coverage ratio)
 Règle CES classique. Limite maximale de la surface empreinte des bâtiments divisée par la surface de la parcelle
+
+Type d'opérateur: Unaire
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: 
+* CES maximal, Nombre, anglais: 'Max LCP',
+* Bonus de CES, Nombre, anglais : 'LCP Bonus'
+
+Paramètres optionnels: RAS
+
+## CES maximal égal à
+Règle CES classique binaire, elle agit comme la précédente mais permet de calculer le CES maximum en fonction d'autres termes (cf [Aide au codage](https://github.com/buildrz/plu-lang/wiki/Aide-au-codage))
+
+Type d'opérateur: Binaire
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: RAS
+Paramètres optionnels: RAS
+
+## CES est inférieur à CES maximal avec bonus de X% sur Ym
+Règle CES pour les parcelles en angle. Elle donne un bonus autour de l'angle sur une distance de Ym
 
 Type d'opérateur: Unaire
 
