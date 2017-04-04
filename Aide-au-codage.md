@@ -53,10 +53,13 @@ Le message d'erreur reprennant en termes exacte le PLU.
 Il y a en effet deux éléments de CES, l'un en binaire l'autre en unaire.
 Prenons la règle suivante : "L'empreinte des bâtiments ne doit pas couvrir plus de 50% de la parcelle"
 Cette règle peut être écrite des deux manières :
+
 soit : ["lcpLessThan","thisParcel",0.5]
+
 soit : ["maxCESBinary","thisParcel",["NO_OPERATOR",0.5]]
 
 Le premier élément est plus simple pour les règles simples, cependant dans le cas où la règle est plus complexe : par exemple si "le CES maximal est égal à la par de logement sociaux parmi les logements (en nombre)"
 
 La seule écriture possible devient : 
+
 ["maxCESBinary","thisParcel",["divide",["nbAppartments","buildings",1],["nbAppartments","buildings",null]]]
