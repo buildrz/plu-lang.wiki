@@ -3,6 +3,12 @@
 ## Coefficient d'emprise au sol
 https://github.com/buildrz/plu-lang/wiki/Parcelle#coefficient-demprise-au-sol-ces
 
+## CES maximal égal à
+https://github.com/buildrz/plu-lang/wiki/Parcelle#ces-maximal-%C3%A9gal-%C3%A0
+
+## CES est inférieur à CES maximal avec bonus de X% sur Ym
+https://github.com/buildrz/plu-lang/wiki/Parcelle#ces-est-inf%C3%A9rieur-%C3%A0-ces-maximal-avec-bonus-de-x-sur-ym
+
 ## Limite complexe d'espace verts
 https://github.com/buildrz/plu-lang/wiki/Parcelle#limite-complexe-despace-verts
 
