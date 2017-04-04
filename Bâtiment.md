@@ -294,8 +294,8 @@ Paramètres obligatoires:
 
 Paramètres optionnels: RAS
 
-## Possède toiture végétalisée (Has green roof)
-Le bâtiment dispose d'une toiture végétalisée
+## Possède toiture spécifique(Has specific roof)
+Le bâtiment dispose d'une toiture spécifique
 
 Type d'opérateur: Unaire
 
@@ -303,35 +303,15 @@ Accepte des listes en operand
 
 Type de sortie: Booléen
 
-Paramètres obligatoires: RAS
+Paramètres obligatoires:
+*Toiture terrasse, booléen, anglais : terrasseRoof
+*Toiture en pente, booléen, anglais : slopedRoof
 
-Paramètres optionnels: RAS
+Paramètres optionnels: 
+*Végétalisée, booléen, anglais : slopedRoof
+*Avec mansarde, booléen, anglais : slopedRoofWithMansards
+*Pente maximale (en degrés), Nombre, anglais : max slope (in degrees)
 
-## Possède toiture terrasse (Has roof terrace)
-Renvoie VRAI si le toit de l'immeuble est plat ou une ensemble de plats.
-
-Type d'opérateur: Unaire
-
-Accepte des listes en operand
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
-## Possède toiture mansart (Has Mansard roof)
-Le bâtiment dispose d'une toiture mansart
-
-Type d'opérateur: Unaire
-
-Accepte des listes en operand
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
 
 ## Présence de fenêtres sur les façades (Has windows)
 Renvoie VRAI si les façades ont des fenêtres ayant une taille supérieure à la taille minimale précisée en paramètre (si précisée).
