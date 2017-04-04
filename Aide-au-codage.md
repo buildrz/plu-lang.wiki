@@ -30,3 +30,13 @@ Attention, on note l'usage "Partie du bâtiment courant située dans la surface"
 
 ## Comment lier différents éléments d'une même règle ?
 Tout les éléments doivent être liés entre eux par des ET. 
+
+## Comment gérer les zones possédant une règle spécifique pour le public ?
+A moins que cela soit précisé, les bâtiments à usage de service public ne suivent que leur règle. Attention, si souvent les bâtiments publics n'ont pas à respecter les règles, quand rien n'est indiqué ils doivent bien suivre les règles des autres.
+
+## Que faire dans le cas où un usage est interdit ?
+S'il est vrai qu'une fonction du type 🥇 
+["isEqual",["proportionOfNew","thisBuilding",1,0,0,0,0,0,0,0,0],["NO_OPERATOR",0]] 
+est suffisante pour dire que le logement est interdit, il est préférable de rédiger la règle de cette manière :
+["ifOperator",["isSuperior",["proportionOfNew","thisBuilding",1,0,0,0,0,0,0,0,0],["NO_OPERATOR",0]],["errorMesssage","aMessage","Dans cette zone les logements sont interdits."],["NO_OPERATOR","allOK"]]
+Le message d'erreur reprennant en termes exacte le PLU.
