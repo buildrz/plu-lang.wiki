@@ -172,9 +172,7 @@ Paramètres obligatoires:
 * ligne servant d'origine au gabarit, Fonction, Variables: ['Element', 'frontBorder', 'sideBorder', 'backBorder', 'sideAndBackBorder', 'roadAxis', 'oppositeBorder'], anglais: envelopeOrigin 
 * coordinates, Coordinates, Variables: ['hFaitage','hEgout' , 'longueurParcelle', 'dAlignementOppose'], anglais: envelopeCoordinates
 
-Paramètres optionnels: 
-* Distance autour du coin avec bonus de hauteur, Nombre, anglais: distance from corner with height bonus
-* coordinates, Coordinates, Variables: ['hFaitage','hEgout' , 'longueurParcelle', 'dAlignementOppose'], anglais: envelopeCoordinates
+Paramètres optionnels: RAS
 
 exemple : ["isUnderMaximalEnvelope","thisBuilding","frontBorder","[0;0][0;hFaitage-3][3;hFaitage][longueurParcelle; hFaitage] ",null,null,null]
 Attention, ici, on interdit totalement au bâtiment de passer entre ce point et le suivant. Dans ce cas, par exemple on interdit de passer au point de passer entre [0;0] et [0;hFaitage-3], ce qui empêche la création de balcons.
@@ -189,9 +187,25 @@ Paramètres obligatoires:
 * ligne servant d'origine au gabarit, Fonction, Variables: ['Element', 'frontBorder', 'sideBorder', 'backBorder', 'sideAndBackBorder', 'roadAxis', 'oppositeBorder'], anglais: envelopeOrigin 
 * coordinates, Coordinates, Variables: ['hFaitage','hEgout' , 'longueurParcelle', 'dAlignementOppose'], anglais: envelopeCoordinates
 
+Paramètres optionnels: RAS
+
+
+## Est en dessous du gabarit d'immeuble(Is under maximal building envelope)
+
+Type d'opérateur: Unaire
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: 
+* ligne servant d'origine au gabarit, Fonction, Variables: ['edge'], anglais: envelopeOrigin 
+* coordinates, Coordinates, Variables: ['hFacade', 'hFaitage', 'longueurParcelle'], anglais: envelopeCoordinates
+
 Paramètres optionnels: 
-* Distance autour du coin avec bonus de hauteur, Nombre, anglais: distance from corner with height bonus
-* coordinates, Coordinates, Variables: ['hFaitage','hEgout' , 'longueurParcelle', 'dAlignementOppose'], anglais: envelopeCoordinates
+* Seulement pour façades non alignées sur limites séparatives, Booléen, anglais: only Non Aligned Facades
+* Seulement pour façades publiques, Booléen, anglais: only front public Facades
+* Seulement pour façades avec des baies principales, Booléen, anglais: only Main Window Facades
+* Seulement pour façades avec des fenetres, Booléen, anglais: only Window Facades
+
 
 
 ## Est en dessous hFacade&hPlafond defini par presc graph Ivry (Is under facade and ceiling height given by graph reqs Ivry)
