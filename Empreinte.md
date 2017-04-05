@@ -289,6 +289,21 @@ Paramètres optionnels:
 * Distance minimale inter-bâtiments en présence de baies seulement sur la façade la plus haute, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin']
 *  Distance minimale inter-bâtiments en présence de fenêtres sur 2 façades sur 2, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin']
 
+## A les façades en vis à vis en retrait orthogonal 
+
+Type d'opérateur : Unaire
+
+Type de sortie : Booléen
+
+Paramètres obligatoires: 
+* Distance orthogonale minimale (fonction),Variables: ['hThis', 'hOther', 'hMax', 'hMin'], anglais: bufferLength
+
+Paramètres optionnels:
+* Ne s'applique qu'en présence d'une fenêtre (Booléen), anglais : onlyWhenOneFacadeHasWindows
+* Ne s'applique que si les deux façades ont des fenêtres (Booléen), anglais : onlyWhenBothFacadeHasWindows
+* Ne s'applique pas au façades adjacentes (Booléen), anglais : onlyNonAdjancentFacades
+
+
 ## Hauteur maximale (Height max)
 https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#hauteur-maximale-height-max
 
