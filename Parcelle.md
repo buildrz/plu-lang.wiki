@@ -156,10 +156,10 @@ Type d'opérateur: Unaire
 
 Type de sortie: Liste
 
-Paramètres obligatoires:
-* Rayon, Nombre, anglais: Radius
-
-Paramètres optionnels (au moins un):
+Paramètres obligatoires: RAS
+Paramètres optionnels (au moins un des deux premiers):
+* Rayon extérieur depuis l'angle, Nombre, anglais : External radius from corner
+* Rayon intérieur depuis l'angle, Nombre, anglais : Internal radius from corner
 * Seulement pour les angles aigus, Booléen, anglais: Only for acute angles
 
 ## Coefficient d'emprise au sol (CES) (Lot coverage ratio)
