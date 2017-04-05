@@ -1,3 +1,13 @@
+# Elements généraux
+
+## Gestion des index de hauteurs
+On prend comme références d'index : 
+
+1 : Sol avant travaux (par défaut), 2 : Cote NGF, 3 : Emprise publique
+
+Dans le cas où rien n'est mentionné, ne pas remplir ces cases. 
+
+
 # Règles classiques
 
 ## Est derrière un autre bâtiment, bâtiment de second ordre
