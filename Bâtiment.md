@@ -206,6 +206,22 @@ Paramètres optionnels:
 * Seulement pour façades avec des baies principales, Booléen, anglais: only Main Window Facades
 * Seulement pour façades avec des fenetres, Booléen, anglais: only Window Facades
 
+## A ses derniers étages en retrait (has last floors set back)
+
+Type d'opérateur: Unaire
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: 
+* numéro de niveau à partir duquel le retrait s'applique, Fonction, Variables: ['lastLevelIndex'], anglais: min floor index for setback
+* retrait, function, Variables: ['hFaitage', 'hFacade', 'hLevel'], anglais: setback
+
+Paramètres optionnels: 
+* Hauteur max façade sous étage en retrait, Nombre, anglais: max facade height
+* Hauteur max façade avec les étages en retrait, Fonction, Variables: ['hFacade'], , anglais: max height with setback floors
+* Seulement pour façades avec des baies principales, Booléen, anglais: only Main Window Facades
+* Seulement pour façades avec des fenetres, Booléen, anglais: only Window Facades
+*Pour toutes les façades, Booléen, anglais: allFacades
 
 
 ## Est en dessous hFacade&hPlafond defini par presc graph Ivry (Is under facade and ceiling height given by graph reqs Ivry)
