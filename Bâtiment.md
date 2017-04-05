@@ -223,19 +223,6 @@ Paramètres optionnels:
 * Seulement pour façades avec des fenetres, Booléen, anglais: only Window Facades
 *Pour toutes les façades, Booléen, anglais: allFacades
 
-
-## Est en dessous hFacade&hPlafond defini par presc graph Ivry (Is under facade and ceiling height given by graph reqs Ivry)
-Règle rare Ivry
-
-Type d'opérateur: Unaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
-
 ## Règle 8 avec gabarits (Rule 8 with 3D envelope)
 Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit)
 Ligne servant d'origine au gabarit: facade de l'autre batiment sur la parcelle (otherBuildingEdge)
