@@ -255,17 +255,6 @@ Paramètres optionnels:
 * b - Coefficient à appliquer à la partie de terre sur la dalle de profondeur 2, Nombre entre 0 et 1,
 * c - Profondeur 2, Nombre 
 
-## Indice "t" (Index "t")
-Parcelle indicée "t" (Rare, seulement pour Montreuil)
-
-Type d'opérateur: Unaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
 ## Profondeur max de la parcelle (Max depth of parcel)
 Renvoie la profondeur maximale de la parcelle. Si le paramètre "Au niveau de Ce Bâtiment" est VRAI alors prend en compte que les limites de la parcelle sur lesquels le batiment a une projection non nulle.
 
