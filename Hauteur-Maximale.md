@@ -26,6 +26,9 @@ Paramètres obligatoires:
 
 Paramètres optionnels: RAS
 
+## Calcul de la hauteur par section pour terrain en pente
+https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#calcul-de-la-hauteur-par-sections-pour-terrain-en-pente-height-computation-for-parcels-with-a-slope
+
 ## Somme de liste
 https://github.com/buildrz/plu-lang/wiki/Nombre#somme-de-liste-list-sum
 
