@@ -281,6 +281,35 @@ Paramètres obligatoires:
 
 Paramètres optionnels: RAS
 
+## S'inscrit dans les héberges de (Follows side wall shape)
+Le bâtiment s'inscrit dans les héberges d'une construction contiguë sur parcelle voisine. Un bonus de hauteur peut être autorisé dans certains cas. 
+Le paramètre optionnel est une fonction décrivant le bonus de hauteur pour le bâtiment courant en fonction de la hauteur du bâtiment contiguë sur parcelle voisine.
+
+Type d'opérateur: binaire
+
+Autres types utilisables avec cet opérateur: Bâtiment sur parcelle voisine 
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: RAS
+
+Paramètres optionnels: 
+* Bonus de hauteur, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin'], anglais: heightBonus 
+
+## Est dans la fourchette de hauteur définie par la prescription graphique (Is within height limits given by graph. reqs)
+
+Type d'opérateur: Binaire
+
+Autres types utilisables avec cet opérateur: prescription graphique linéaire, prescription graphique surfacique
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: 
+* hauteur minimale authorisée, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux'], anglais: hmin
+* hauteur maximale authorisée, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux'], anglais: hmax
+
+Paramètres optionnels: RAS
+
 ## Est en dessous du gabarit issu de prescription graphique (Is under maximal envelope defined by graph. presc)
 Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit)
 Ligne servant d'origine au gabarit: il faut choisir une des variables de la liste: 
@@ -297,36 +326,7 @@ Paramètres obligatoires:
 * coordinates, Coordinates, Variables: ['hFaitage','hEgout', 'longueurParcelle', 'donneeNumUn', 'donneeNumDeux'], anglais: envelopeCoordinates
 
 Paramètres optionnels: RAS
-
-## Est dans la fourchette de hauteur définie par la prescription graphique (Is within height limits given by graph. reqs)
-
-Type d'opérateur: Binaire
-
-Autres types utilisables avec cet opérateur: prescription graphique linéaire, prescription graphique surfacique
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: 
-* hauteur minimale authorisée, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux'], anglais: hmin
-* hauteur maximale authorisée, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux'], anglais: hmax
-
-Paramètres optionnels: RAS
-
-## S'inscrit dans les héberges de (Follows side wall shape)
-Le bâtiment s'inscrit dans les héberges d'une construction contiguë sur parcelle voisine. Un bonus de hauteur peut être autorisé dans certains cas. 
-Le paramètre optionnel est une fonction décrivant le bonus de hauteur pour le bâtiment courant en fonction de la hauteur du bâtiment contiguë sur parcelle voisine.
-
-Type d'opérateur: binaire
-
-Autres types utilisables avec cet opérateur: Bâtiment sur parcelle voisine 
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: 
-* Bonus de hauteur, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin'], anglais: heightBonus 
-
+ 
 ## Ratio maximal entre surfaces plancher des deux derniers étages (Max ratio betwenn floor areas of the two highest floors)
 Renvoie VRAI si la surface de plancher du dernier niveau est inférieure à X% de la surface de plancher de l'avant dernier niveau.
 
