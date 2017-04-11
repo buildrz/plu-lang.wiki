@@ -197,6 +197,8 @@ Paramètres obligatoires:
 
 Paramètres optionnels: RAS
 
+Le bonus s'ajoute au CES maximal pour la zone partant de l'angle.
+
 ## A au moins N percées visuelles (Has at least N Visual interstices)
 La parcelle a au moins N percés visuelles 
 
