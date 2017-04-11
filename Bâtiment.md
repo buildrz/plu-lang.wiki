@@ -49,7 +49,7 @@ Paramètres optionnels:
 * Longueur maximale permise des balcons en pourcentage de longueur de façade (Nombre), anglais : maxPercentage
 
 ## Empreinte (Footprint)
-La projection au sol du bâtiment ou partie du bâtiment. Il est possible de préciser une hauteur minimale et une hauteur maximale au delà desquelles on ignore les parties du bâtiment pour la projection. 
+La projection au sol du bâtiment ou partie du bâtiment. Il est possible de préciser une hauteur minimale et une hauteur maximale au delà desquelles on ignore les parties du bâtiment pour la projection. Par défaut on prend comme valeurs 0 et l'infini en terme de hauteur.
 
 Type d'opérateur: Unaire
 
