@@ -91,3 +91,9 @@ hEgout et hFaçade : il s'agit de la dimension de la première verticale de la f
 
 hMax et hFaitage : il s'agit du point le plus haut du bâtiment
 ![](https://github.com/buildrz/plu-lang/blob/master/hMaxhEgout.jpg?raw=true)
+
+hThis/hOther : This indique que l'opérateur de cette fonction est appliqué au bâtiment sur lequel on se place et Other indique que l'on se considère que l'on se place sur l'autre bâtiment
+
+proportionDeParcelleNonConstruite : cet opérateur peut être utilisé dans les paramètres de pleine terre et de calcul de surface d'espace vert. On prend en compte l'ensemble de la parcelle qui n'est pas couverte par un bâtiment, une annexe ou n'importe quel élément construit.
+
+dAlignementOpposé : cette valeur est la distance entre le point le plus proche de la parcelle du point concerné et le point de la parcelle de l'autre côté de la rue qui en est le plus proche.
