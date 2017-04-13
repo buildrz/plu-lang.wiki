@@ -47,6 +47,9 @@ Tout les éléments doivent être liés entre eux par des ET.
 ## Comment gérer les zones possédant une règle spécifique pour le public ?
 A moins que cela soit précisé, les bâtiments à usage de service public ne suivent que leur règle. Attention, si souvent les bâtiments publics n'ont pas à respecter les règles, quand rien n'est indiqué ils doivent bien suivre les règles des autres.
 
+## Quand dois-je utiliser les retraits linéaires et les retraits orthogonaux ?
+Par défaut, on considère que les retraits sont linéaires. Cependant, si le contraire est mentionné ou que le retrait change en fonction de la présence ou non de fenêtres ou de baies principales le retrait est orthogonal car on s’intéresse aux vues depuis les bâtiments.
+
 ## Que faire dans le cas où un usage est interdit ?
 S'il est vrai qu'une fonction du type : 
 
