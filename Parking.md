@@ -43,4 +43,13 @@ Pour l'utilisation des paramètres de prise en compte de la surface d'un usage, 
 
 ## Logement et logement social
 
-Pour le logement et le logement social, on fonctionne de la même manière, mais on prend ici le nombre de logement et non les mètres carrés.
+Pour le logement et le logement social, on fonctionne de la même manière, mais on prend ici le nombre de logement et non les mètres carrés. En effet le calcul se basant sur la surface est présent dans le tableau précédent.
+Les catégories T1/T2/T3... distinguent les types d'appartements.  
+
+## Surfaces complémentaires en m²
+
+Ces surfaces représentent les espaces complémentaires qui seront nécessaires pour les autres fonctions de parkings, par exemple les vélos, motos et les aires de livraisons. On entre ici un ratio m² directement car si un nombre est demandé on concidère que l'on utilise la surface classique d'une place.
+
+## Nombre de vélo par m² de SP
+
+Le ratio ici sert pour le logement en effet les ratio sont différents pour le logement qui nécessite plus de place vélo que les autres fonctions. Comme précédemment on marche en default et first step.
