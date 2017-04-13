@@ -87,7 +87,9 @@ Le cas ci-dessous n'est ainsi autorisé que dans le cas aligné ou en retrait.
 # Définition des éléments dans les fonctions
 donneeNumUn et donneeNumDeux : ces éléments permettent de récupérer les données provenant des prescriptions graphiques.
 
-hEgout et hFaçade : il s'agit de la dimension de la première verticale de la façade (voir schéma)
+hFaçade : il s'agit de la dimension de la première verticale de la façade (voir schéma)
+
+hEgout : c'est le max des hFacade
 
 hMax et hFaitage : il s'agit du point le plus haut du bâtiment
 ![](https://github.com/buildrz/plu-lang/blob/master/hMaxhEgout.jpg?raw=true)
