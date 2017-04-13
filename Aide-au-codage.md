@@ -75,4 +75,7 @@ La seule écriture possible devient :
 ["maxCESBinary","thisParcel",["divide",["nbAppartments","buildings",1],["nbAppartments","buildings",null]]]
 
 ## Quelle est la différence entre "ce bâtiment est aligné ou ce bâtiment est en retrait" et "ce bâtiment est aligné ou en retrait" ?
-Ecrire la première solution veut dire que le bâtiment entier est aligné ou que le bâtiment est entièrement en retrait. La seconde solution, elle, indique que l'on opère une itération sur les façades. Le cas ci-dessous n'est ainsi autorisé que dans le cas aligné ou en retrait.
+Ecrire la première solution veut dire que le bâtiment entier est aligné ou que le bâtiment est entièrement en retrait. La seconde solution, elle, indique que l'on opère une itération sur les façades. 
+
+Le cas ci-dessous n'est ainsi autorisé que dans le cas aligné ou en retrait.
+![](https://github.com/buildrz/plu-lang/blob/master/dessin%20align%C3%A9%20ou%20en%20retrait.jpg?raw=true)
