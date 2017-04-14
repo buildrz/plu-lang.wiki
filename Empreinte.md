@@ -27,7 +27,7 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: RAS
 
 ## Est dans la fourchette de retrait définie par prescription graphique
-L'empreinte commence dans un retrait compris dans un intervalle donné par des nombres provenant des prescriptions graphiques.
+L'empreinte commence dans un retrait compris dans un intervalle donné par des nombres provenant des prescriptions graphiques. 
 
 Type d'opérateur: Binaire
 
@@ -38,6 +38,7 @@ Type de sortie: Booléen
 Paramètres obligatoires: RAS 
 
 Paramètres optionnels: 
+*Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
 *Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
 
 ## Est en retrait orthogonal (Min setback)
