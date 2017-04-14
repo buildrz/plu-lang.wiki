@@ -5,6 +5,21 @@
 La parcelle courante
 
 # Opérateurs utilisables avec Parcelle
+
+## Hauteur sur une partie de la parcelle
+Cette règle s'applique d'un manière proche de celle d'un CES, on limite la hauteur sur une proportion de parcelle comme on limite la surface des empreintes lors d'un CES. 
+
+Type d'opérateur: Binaire
+
+Type de sortie: Booléen
+
+Paramètres obligatoires:
+*proportion de la parcelle, Nombre, anglais : part of the parcel
+*hauteur de cette partie de la parcelle, Nombre, anglais : height of this parcel part
+Paramètres optionnels: 
+*hauteur de l'autre partie de la parcelle, Nombre, anglais : height of the other parcel part
+*Index de hauteur utilisé, Nombre, anglais : height type
+
 ## Zonage
 Renvoit le zonage de cette parcelle.
 
