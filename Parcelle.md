@@ -14,10 +14,15 @@ Type d'opérateur: Binaire
 Type de sortie: Booléen
 
 Paramètres obligatoires:
+
 *proportion de la parcelle, Nombre, anglais : part of the parcel
+
 *hauteur de cette partie de la parcelle, Nombre, anglais : height of this parcel part
+
 Paramètres optionnels: 
+
 *hauteur de l'autre partie de la parcelle, Nombre, anglais : height of the other parcel part
+
 *Index de hauteur utilisé, Nombre, anglais : height type
 
 ## Zonage
