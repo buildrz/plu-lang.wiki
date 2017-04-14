@@ -26,6 +26,20 @@ Paramètres obligatoires: RAS
 
 Paramètres optionnels: RAS
 
+## Est dans la fourchette de retrait définie par prescription graphique
+L'empreinte commence dans un retrait compris dans un intervalle donné par des nombres provenant des prescriptions graphiques.
+
+Type d'opérateur: Binaire
+
+Autres types utilisables avec cet opérateur: Bordure, Prescription graphique linéaire
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: RAS 
+
+Paramètres optionnels: 
+*Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
+
 ## Est en retrait orthogonal (Min setback)
 L'ensemble de l'empreinte est en retrait de X mètres par rapport à la bordure de la parcelle donnée en second argument.
 
