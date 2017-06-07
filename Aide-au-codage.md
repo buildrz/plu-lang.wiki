@@ -83,6 +83,10 @@ Ecrire la première solution veut dire que le bâtiment entier est aligné ou qu
 Le cas ci-dessous n'est ainsi autorisé que dans le cas aligné ou en retrait.
 ![](https://github.com/buildrz/plu-lang/blob/master/dessin%20align%C3%A9%20ou%20en%20retrait.jpg?raw=true)
 
+## Comment marche la hauteur en étage dans les différents paramètres ?
+Etage N du bâtiment : L'étage au dessus du RDC est le 2
+Hauteur en étages : Un bâtiment possédant juste un RDC possède 1 étage
+
 
 # Définition des éléments dans les fonctions
 donneeNumUn et donneeNumDeux : ces éléments permettent de récupérer les données provenant des prescriptions graphiques.
