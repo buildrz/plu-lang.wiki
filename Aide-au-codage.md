@@ -85,6 +85,7 @@ Le cas ci-dessous n'est ainsi autorisé que dans le cas aligné ou en retrait.
 
 ## Comment marche la hauteur en étage dans les différents paramètres ?
 Etage N du bâtiment : L'étage au dessus du RDC est le 2
+
 Hauteur en étages : Un bâtiment possédant juste un RDC possède 1 étage
 
 
