@@ -15,15 +15,13 @@ Type de sortie: Booléen
 
 Paramètres obligatoires:
 
-*proportion de la parcelle, Nombre, anglais : part of the parcel
-
-*hauteur de cette partie de la parcelle, Nombre, anglais : height of this parcel part
+* Proportion de la parcelle, Nombre, anglais : part of the parcel
+* Hauteur de cette partie de la parcelle, Nombre, anglais : height of this parcel part
 
 Paramètres optionnels: 
 
-*hauteur de l'autre partie de la parcelle, Nombre, anglais : height of the other parcel part
-
-*Index de hauteur utilisé, Nombre, anglais : height type
+* Hauteur de l'autre partie de la parcelle, Nombre, anglais : height of the other parcel part
+* Index de hauteur utilisé, Nombre, anglais : height type
 
 ## Zonage
 Renvoit le zonage de cette parcelle.
