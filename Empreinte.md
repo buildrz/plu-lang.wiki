@@ -38,8 +38,8 @@ Type de sortie: Booléen
 Paramètres obligatoires: RAS 
 
 Paramètres optionnels: 
-*Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
-*Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
+* Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
+* Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
 
 ## Est en retrait orthogonal (Min setback)
 L'ensemble de l'empreinte est en retrait de X mètres par rapport à la bordure de la parcelle donnée en second argument.
