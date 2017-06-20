@@ -237,7 +237,7 @@ Paramètres obligatoires:
 Paramètres optionnels: RAS
 
 ## Est derrière un autre bâtiment (Is behind another building)
-Le bâtiment courant est derrière un autre bâtiment par rapport à la bordure donnée en second argument. (Rare, vu seulement à Montreuil).
+Le bâtiment courant est derrière un autre bâtiment par rapport à la bordure donnée en second argument. 
 
 Type d'opérateur: Binaire
 
@@ -303,6 +303,8 @@ Paramètres optionnels:
 * Distance minimale inter-bâtiments en présence de baies seulement sur la façade la plus basse, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin']
 * Distance minimale inter-bâtiments en présence de baies seulement sur la façade la plus haute, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin']
 *  Distance minimale inter-bâtiments en présence de fenêtres sur 2 façades sur 2, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin']
+* Recul mesuré seulement au centre de la façade, Booléen
+* Seules les fenetres avec vue sont considerees comme fenetres, Booléen
 
 ## A les façades en vis à vis en retrait orthogonal 
 
