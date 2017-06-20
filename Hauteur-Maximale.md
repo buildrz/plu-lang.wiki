@@ -22,9 +22,24 @@ Type d'opérateur: Unaire
 Type de sortie: Hauteur Maximale
 
 Paramètres obligatoires: 
-* Distance depuis le coin, Nombre, anglais: distanceFromAngle
+* Distance depuis le coin, Fonction, Variables: ['minRoadWidth'], anglais: distanceFromAngle
 
 Paramètres optionnels: RAS
+
+## Bonus de hauteur en cas de croisement
+En cas de parcelle situé à l'angle de deux voies, la hauteur définie sur la voie la plus large peut être appliquée sur la voie la moins large sur une longueur de X mètres.
+
+Type d'opérateur: Unaire
+
+Type de sortie: Hauteur Maximale
+
+Paramètres obligatoires: RAS
+
+Paramètres optionnels: 
+* Distance depuis le coin, Nombre, anglais: distanceFromAngle
+* Bonus de hauteur en proportion, Nombre, anglais : Height Bonus (proportion)
+* Bonus de hauteur, Nombre, anglais : Height Bonus
+
 
 ## Calcul de la hauteur par section pour terrain en pente
 https://github.com/buildrz/plu-lang/wiki/B%C3%A2timent#calcul-de-la-hauteur-par-sections-pour-terrain-en-pente-height-computation-for-parcels-with-a-slope
