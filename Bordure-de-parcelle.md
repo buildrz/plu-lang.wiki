@@ -46,6 +46,17 @@ Paramètres obligatoires: RAS
 
 Paramètres optionnels: RAS
 
+## Constitue un coin 
+Cet opérateur permet de discriminer les bordures publiques 
+
+Type d'opérateur: Unaire
+
+Type de sortie: Booléen
+
+Paramètres obligatoires: RAS
+
+Paramètres optionnels: RAS
+
 ## Est aligné ou en retrait minimal
 https://github.com/buildrz/plu-lang/wiki/Ligne#est-align%C3%A9-ou-en-retrait-retrait-minimal
 
