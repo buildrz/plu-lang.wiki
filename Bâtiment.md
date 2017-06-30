@@ -41,8 +41,8 @@ Type d'opérateur: unaire
 Type de sortie: Booléen
 
 Paramètres obligatoires: 
-* Altitude minimale permise des balcons en mètres (Nombre), anglais: minHeight
-* Profondeur maximale permise des balcons (Nombre), anglais : maxDepth
+* Altitude minimale permise des balcons en mètres (Fonction), variable : ['hFaitage','hEgout'], anglais: minHeight
+* Profondeur maximale permise des balcons (Fonction),variable : ['hFaitage','hEgout'], anglais : maxDepth
 
 Paramètres optionnels:
 * Longueur maximale permise des balcons en mètres (Nombre), anglais : maxLength
