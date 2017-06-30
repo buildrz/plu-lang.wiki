@@ -74,3 +74,5 @@ https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#union
 ## Distance orthogonale minimale jusqu'au centre de la façade (Min orthogonal distance to edge center)
 https://github.com/buildrz/plu-lang/wiki/Fa%C3%A7ade#distance-orthogonale-minimale-jusquau-centre-de-la-fa%C3%A7ade-min-orthogonal-distance-to-edge-center
 
+## Est derrière un autre bâtiment par rapport à
+https://github.com/buildrz/plu-lang/wiki/Empreinte#est-derri%C3%A8re-un-autre-b%C3%A2timent-is-behind-another-building
