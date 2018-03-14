@@ -59,10 +59,14 @@ Par exemple:
 
   Les fichiers suivant permettent de faire le lien entre les operateurs du langage, et les noms utilisés dans ce wiki:
 
-  * [opérateurs binaires](concepts/binary_operators.js)
-  * [opérateurs de liste](wiki/concepts/list_operators.js)
-  * [listes](wiki/concepts/list.js)
-  * [objets](wiki/concepts/object.js)
-  * [operateurs unaires](wiki/concepts/unary_operators.js)
-  * [operateurs ternaires](wiki/concepts/ternary_operators.js)
+  * [objets](concepts/object.js)
+  * [listes](concepts/list.js)
+  * [operateurs unaires](concepts/unary_operator.js)
+  * [opérateurs binaires](concepts/binary_operator.js)
+  * [operateurs ternaires](concepts/ternary_operator.js)
+  * [opérateurs de listes](concepts/list_operator.js)
+
+
+
+
 
