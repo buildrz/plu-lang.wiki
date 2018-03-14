@@ -59,7 +59,7 @@ Par exemple:
 
   Les fichiers suivant permettent de faire le lien entre les operateurs du langage, et les noms utilisés dans ce wiki:
 
-  * [opérateurs binaires](wiki/concepts/binary_operators.js)
+  * [opérateurs binaires](concepts/binary_operators.js)
   * [opérateurs de liste](wiki/concepts/list_operators.js)
   * [listes](wiki/concepts/list.js)
   * [objets](wiki/concepts/object.js)
