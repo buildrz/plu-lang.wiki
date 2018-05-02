@@ -1,21 +1,5 @@
 # Description du type
-Objets n'ayant que deux valeurs possibles, soit VRAI soit FAUX
-
-# Objets du type Booléen
-
-## Erreur (Error)
-
-Renvoie FAUX et permet d'afficher un texte d'erreur à l'utilisateur.
-
-Paramètres obligatoires:
-* Texte à afficher, Texte, anglais: errorText
-
-## Warning (Avertissement)
-
-Renvoie VRAI et permet d'afficher un texte d'information ou de mise en garde à l'utilisateur.
-
-Paramètres obligatoires:
-* Texte à afficher, Texte, anglais: warningText
+Objet n'ayant que deux valeurs possibles : soit VRAI, soit FAUX
 
 # Opérateurs utilisables avec Booléen
 
@@ -32,7 +16,7 @@ Paramètres optionnels: RAS
 
 ## OU (Or)
 
-Si un des deux arguments est VRAI, renvoie VRAI. Renvoie FAUX si les deux arguments sont FAUX.
+Si au moins l'un des deux arguments est VRAI, renvoie VRAI. Renvoie FAUX si les deux arguments sont FAUX.
 
 Type d'opérateur: Binaire
 
