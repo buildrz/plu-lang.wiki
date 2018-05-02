@@ -127,22 +127,8 @@ Paramètres obligatoires: RAS
 
 Paramètres optionnels: RAS
 
-## Longueur ininterrompue limite sur la bordure (Max aligned uninterrupted length)
-La longueur maximum ininterrompue de la façade de l'empreinte alignée sur la bordure de la parcelle ou la ligne donnée en second argument
-
-Type d'opérateur: Binaire
-
-Autres types utilisables avec cet opérateur: Bordure
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: 
-* Longueur max, Nombre, anglais: maxLength
-
-Paramètres optionnels: RAS
-
 ## Est partiellement aligné sur la bordure (Is partially aligned)
-Les façades du bâtiment situées en face des bordures (i.e. dont le projeté orthogonal sur les bordures est non vide) sont alignées par rapport aux bordures de la parcelle donnée en second argument sur une longeur qui est supérieure à X * longeur de la projection de l'empreinte sur la bordure.
+Les façades du bâtiment situées en face des bordures (i.e. dont le projeté orthogonal sur les bordures est non vide) sont alignées par rapport aux bordures de la parcelle donnée en second argument sur une longeur qui est supérieure à X * longueur de la projection de l'empreinte sur la bordure.
 
 Type d'opérateur: Binaire
 
