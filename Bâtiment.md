@@ -283,20 +283,6 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: 
 * Bonus de hauteur, Fonction, Variables: ['hThis', 'hOther', 'hMax', 'hMin'], anglais: heightBonus 
 
-## Est dans la fourchette de hauteur définie par la prescription graphique (Is within height limits given by graph. reqs)
-
-Type d'opérateur: Binaire
-
-Autres types utilisables avec cet opérateur: prescription graphique linéaire, prescription graphique surfacique
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: 
-* hauteur minimale authorisée, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux'], anglais: hmin
-* hauteur maximale authorisée, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux'], anglais: hmax
-
-Paramètres optionnels: RAS
-
 ## Est en dessous du gabarit issu de prescription graphique (Is under maximal envelope defined by graph. presc)
 Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit)
 Ligne servant d'origine au gabarit: il faut choisir une des variables de la liste: 
