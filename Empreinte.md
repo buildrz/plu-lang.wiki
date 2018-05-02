@@ -141,29 +141,6 @@ Paramètres obligatoires:
 
 Paramètres optionnels: RAS
 
-## Est en retrait minimal avec projection de façade (Min setback with facade projection)
-L'ensemble de l'empreinte est en retrait par rapport à la bordure de la parcelle donnée en second argument d'une distance obtenue à partir de la projection de la façade.
-(Rare, vu qu'à Chatenay).
-
-Type d'opérateur: Binaire
-
-Autres types utilisables avec cet opérateur: Ligne, Bordure, Prescription graphique linéaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: 
-* Le retrait par défaut (ou en absence de fenêtres), Fonction, Variables: ['profileFacade']
-
-Paramètres optionnels:
-* Nombre minimal de frontières sur lesquels on doit être aligné, Nombre, anglais: minAlignedBorders
-* Taille horizonatale minimale des fenêtres, Nombre, anglais: minHorizontalWindowSize
-* Taille verticale minimale des fenêtres, Nombre, anglais: minVerticalWindowSize
-* Retrait minimal en présence de fenêtres sur la façade, Fonction, Variables: ['profileFacade']
-* Retrait minimal en présence de baies principales sur la façade, Fonction, Variables: ['profileFacade']
-* Retrait minimal en présence de baies non-principales sur la façade, Fonction, Variables: ['profileFacade']
-* Retrait minimal en présence de fenêtres avec vue directe sur la façade, Fonction, Variables: ['profileFacade']
-* Retrait minimal en présence de fenêtres sans vue directe sur la façade, Fonction, Variables: ['profileFacade']
-
 ## Façades en retrait (Egdes are setback)
 Les façades, calculées avec les règles de prospect, sont en retrait maximal de Xm et retrait minimal de Ym par rapport à la bordure ou la ligne précisée en deuxième argument.
 Au moins un des deux paramètres doit être précisé.
