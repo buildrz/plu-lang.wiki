@@ -41,8 +41,10 @@ Paramètres optionnels:
 * Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
 * Le retrait minimal autorisé, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux']
 
-## Est en retrait orthogonal (Min setback)
+## Est en retrait (Is set back)
 L'ensemble de l'empreinte est en retrait de X mètres par rapport à la bordure de la parcelle donnée en second argument.
+* Lorsque seul le retrait par défaut est renseigné, le retrait est alors linéaire. Saisir _X_ m dans le champ Retrait par défaut revient à créer un buffer de _X_ m tout autour du bâtiment.
+* Lorsqu'une autre valeur de retrait est renseignée (exemple : le retrait minimal en présence de fenêtres sur la façade), ce retrait devient orthogonal.
 
 Type d'opérateur: Binaire
 
@@ -65,42 +67,10 @@ Paramètres optionnels:
 * Nombre minimal de frontières desquelles on doit être en retrait, Nombre, anglais: minsetbackBorders
 * Recul mesuré seulement au centre de la façade, Booléen
 
-## Est aligné ou en retrait, distance linéaire (Is aligned or set back linear distance)
-L'ensemble de l'empreinte est aligné ou en retrait de X mètres par rapport à la bordure de la parcelle donnée en second argument. La distance étant mesurée linéairement. Règle rare
+## Est aligné ou en retrait (Is aligned or set back)
+Les façades du bâtiment sont alignées ou en retrait de X m par rapport à la bordure de la parcelle donnée en second argument. Un nombre minimal de frontières sur lesquels on doit être aligné peut être précisé. 
 
-Type d'opérateur: Binaire
-
-Autres types utilisables avec cet opérateur: Ligne, Bordure, Prescription graphique linéaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: 
-* Le retrait, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux', 'hEgout', 'hMax']
-
-Paramètres optionnels:
-* Nombre minimal de frontières desquelles on doit être aligné, Nombre, anglais: minalignedBorders
-* Recul mesuré seulement au centre de la façade, Booléen
-
-## Est en retrait, distance linéaire (Is aligned or set back linear distance)
-L'ensemble de l'empreinte est en retrait de X mètres par rapport à la bordure de la parcelle donnée en second argument. La distance étant mesurée linéairement. Règle rare
-
-Type d'opérateur: Binaire
-
-Autres types utilisables avec cet opérateur: Ligne, Bordure, Prescription graphique linéaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: 
-* Le retrait, Fonction, Variables: ['donneeNumUn', 'donneeNumDeux', 'hEgout', 'hMax']
-* Alignement autorisé, Booléen
-
-Paramètres optionnels:
-* Nombre minimal de frontières desquelles on doit être en retrait, Nombre, anglais: minsetbackBorders
-
-## Est aligné ou en retrait orthogonal (Is aligned or set back)
-Les façades du bâtiment sont alignées ou en retrait de Xm par rapport à la bordure de la parcelle donnée en second argument. Un nombre minimal de frontières sur lesquels on doit être aligné peut être précisé. 
-
-Il est possible de rentrer divers retraits en fonction de la présence ou non de fenêtres sur la façade et de leur nature (baies principale (déterminé par utilisateur final via IU), avec vue directe sur une des terrains avoisinants). 
+Il est possible de rentrer divers retraits en fonction de la présence ou non de fenêtres sur la façade et de leur nature (baies principale (déterminé par utilisateur final via IU), avec vue directe sur un des terrains avoisinants). 
 
 Il est aussi possible de préciser la largeur et la hauteur minimale d'une fenêtre en dessous desquelles une ouverture ne sera pas considérée comme fenêtre.
 
