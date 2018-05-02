@@ -190,7 +190,7 @@ Paramètres obligatoires:
 Paramètres optionnels: RAS
 
 
-## Est en dessous du gabarit d'immeuble(Is under maximal building envelope)
+## Est en dessous du gabarit d'immeuble (Is under maximal building envelope)
 
 Type d'opérateur: Unaire
 
@@ -226,7 +226,7 @@ Paramètres optionnels:
 ## Règle 8 avec gabarits (Rule 8 with 3D envelope)
 Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit)
 Ligne servant d'origine au gabarit: facade de l'autre batiment sur la parcelle (otherBuildingEdge)
-Séquence de points: liste de pairs de coordonées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: ['hThis','hOther','hMax','hMin','longueurParcelle','hPremierPlancherAyantBaiePrincipale']
+Séquence de points: liste de paires de coordonnées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: ['hThis','hOther','hMax','hMin','longueurParcelle','hPremierPlancherAyantBaiePrincipale']
 
 Type d'opérateur: Unaire
 
@@ -290,7 +290,9 @@ Séquence de points: liste de pairs de coordonnées, chaque coordonnée est du t
 
 Type d'opérateur: Binaire
 
-Autres types utilisables avec cet opérateur: prescription graphique linéaire
+Autres types utilisables avec cet opérateur:
+* prescription graphique linéaire
+* prescription graphique surfacique
 
 Type de sortie: Booléen
 
