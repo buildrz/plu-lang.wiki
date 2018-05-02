@@ -20,7 +20,7 @@
 - [Façade](wiki/Fa%C3%A7ade)
 - [Fenêtre](wiki/Fen%C3%AAtre)
 - [Hauteur](wiki/Hauteur)
-- [Hauteur-max](wiki/Hauteur-Maximale)
+- [Hauteur Maximale](wiki/Hauteur-Maximale)
 - [Ligne](wiki/Ligne)
 - [Liste](wiki/Liste)
 - [Niveau](wiki/Niveau)
