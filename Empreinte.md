@@ -112,7 +112,7 @@ Paramètres optionnels:
 * Nombre minimal de frontières sur lesquels on doit être aligné, Nombre, anglais: minAlignedBorders
 * Seulement pour les façades aveugles, Booléen anglais: onlyforblingwalls
 
-## Longueur alignée (Aligned length)
+## Longueur alignée totale (Aligned length)
 La longueur totale des façades du/des empreintes(s) alignée sur la bordure de la parcelle donnée en second argument. 
 
 Type d'opérateur: Binaire
@@ -128,7 +128,7 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: RAS
 
 ## Est partiellement aligné sur la bordure (Is partially aligned)
-Les façades du bâtiment situées en face des bordures (i.e. dont le projeté orthogonal sur les bordures est non vide) sont alignées par rapport aux bordures de la parcelle donnée en second argument sur une longeur qui est supérieure à X * longueur de la projection de l'empreinte sur la bordure.
+Les façades du bâtiment situées en face des bordures (i.e. dont le projeté orthogonal sur les bordures est non vide) sont alignées par rapport aux bordures de la parcelle donnée en second argument sur une longueur qui est supérieure à X * longueur de la projection de l'empreinte sur la bordure.
 
 Type d'opérateur: Binaire
 
