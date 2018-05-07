@@ -13,8 +13,8 @@ Paramètres obligatoires: RAS
 
 Paramètres optionnels: RAS
 
-## Derrière il y a un parc (behind there is a park)
-Renvoie VRAI si la limite est une limite publique et derrière il y a un parc (interaction complexe avec prescriptions graphiques ne va marcher que dans les communes où ces prescriptions vont être implementés).
+## Derrière il y a espace public spécial (Behind there is)
+Renvoie VRAI si la limite est une limite publique et si derrière elle il y a une piste cyclable, une voie piétonne ou un parc (interaction complexe avec prescriptions graphiques - ne va marcher que dans les communes où ces prescriptions vont être implémentées).
 
 Type d'opérateur: Unaire
 
@@ -22,18 +22,10 @@ Type de sortie: Booléen
 
 Paramètres obligatoires: RAS
 
-Paramètres optionnels: RAS
-
-## Derrière il y a une voie piétonne ou cyclable (behind there is a bike or footpath)
-Renvoie VRAI si la limite est une limite publique et derrière il y a une voie piétonne ou cyclable (interaction complexe avec prescriptions graphiques ne va marcher que dans les communes où ces prescriptions vont être implementés).
-
-Type d'opérateur: Unaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
+Paramètres optionnels:
+- Une voie cyclable, Booléen
+- Une voie piétonne, Booléen
+- Un parc, Booléen
 
 ## Largeur de voie (Road width)
 Si la bordure est publique renvoie la largeur de la voie et sinon renvoie 0.
@@ -110,5 +102,3 @@ https://github.com/buildrz/plu-lang/wiki/Objet-g%C3%A9om%C3%A9trique#union
 
 ## Distance orthogonale minimale jusqu'au centre de la façade (Min orthogonal distance to edge center)
 https://github.com/buildrz/plu-lang/wiki/Fa%C3%A7ade#distance-orthogonale-minimale-jusquau-centre-de-la-fa%C3%A7ade-min-orthogonal-distance-to-edge-center
-
-
