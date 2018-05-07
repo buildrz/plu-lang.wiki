@@ -69,7 +69,7 @@ Renvoie la hauteur du point le plus haut du bâtiment ou de la partie de bâtime
 
 Type d'opérateur: unaire
 
-Autres types utilisables avec cet opérateur: Niveau, Bâtiment sur parcelle voisine, Fenêtre, Façade, Empreinte
+Autres types utilisables avec cet opérateur: Niveau, Bâtiment sur parcelle voisine, Façade, Empreinte
 
 Type de sortie: Hauteur Maximale
 
@@ -93,8 +93,8 @@ Paramètres obligatoires: RAS
 
 Paramètres optionnels: RAS
 
-## Hauteur en étages (Number of floors)
-Hauteur du bâtiment en étages RDC compris. (Exemple; un bâtiment avec juste un RDC renvoit 1, un batiment R+1 renvoit 2, etc...).
+## Hauteur en niveaux (Number of floors)
+Hauteur du bâtiment en étages RDC compris. (Exemple; un bâtiment avec juste un RDC renvoie 1, un bâtiment R+1 renvoie 2, etc.).
 
 Type d'opérateur: Unaire
 
@@ -242,7 +242,7 @@ Paramètres optionnels: RAS
 Renvoi VRAI si le bâtiment s'inscrit sous un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit). A la différence de "Est en dessous du gabarit" les différents point de coordonnés sont reliés par des portions de cercle et non pas des droites.
 Ligne servant d'origine au gabarit: il faut choisir une des variables de la liste: 
 Séquence de points: liste de pairs de coordonnées, chaque coordonnée est du type Fonction et peut utiliser les variables suivantes: 
-Rare, vu seulement à Paris.
+Rare, vu seulement à Paris et à Suresnes.
 
 Type d'opérateur: Unaire
 
@@ -251,20 +251,6 @@ Type de sortie: Booléen
 Paramètres obligatoires: 
 * ligne servant d'origine au gabarit, Fonction, Variables: ['element', 'frontBorder', 'sideBorder','backBorder', 'roadAxis', 'oppositeBorder'], anglais: envelopeOrigin 
 * coordinates, Coordinates, Variables: ['hFaitage', 'longueurParcelle'], anglais: envelopeCoordinates
-
-Paramètres optionnels: RAS
-
-## Épouse le gabarit (Follows maximal envelope)
-Renvoi VRAI si le bâtiment suit exactement un gabarit défini par l'utilisateur (cf utilitaire de dessin de gabarit)
-
-Type d'opérateur: Unaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: 
-* le gabarit, Gabarit
-* ligne servant d'origine au gabarit, Fonction, Variables: ['element', 'frontBorder', 'sideBorder','backBorder', 'roadAxis', 'oppositeBorder'], anglais: envelopeOrigin 
-* coordinates, Coordinates, Variables: ['hFaitage', 'longueurParcelle',], anglais: envelopeCoordinates
 
 Paramètres optionnels: RAS
 
@@ -347,47 +333,6 @@ Paramètres obligatoires: RAS
 Paramètres optionnels: 
 * Dimension horizontale minimale, Nombre
 * Dimension verticale minimale, Nombre
-
-## Liste des fenêtres (Windows)
-Liste des fenêtres ayant une taille supérieure à la taille minimale précisée en paramètre (si précisée).
-
-Type d'opérateur: Unaire
-
-Autres types utilisables avec cet opérateur: Niveau, Bâtiment sur parcelle voisine, Façade
-
-Type de sortie: Liste
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: 
-* Dimension horizontale minimale, Nombre
-* Dimension verticale minimale, Nombre
-
-## A des fenêtres avec vue directe (Has windows with direct view)
-Renvoie VRAI si des fenêtres sur la/les façades disposent de vues directes sur la parcelle voisine
-
-Type d'opérateur: Unaire
-
-Autres types utilisables avec cet opérateur: Niveau, Bâtiment sur parcelle voisine, Façade
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
-## A des baies principales (Main window)
-Renvoie VRAI si des sur la/les façades sont des baies de pièces principales.
-
-Type d'opérateur: Unaire
-
-Autres types utilisables avec cet opérateur : Niveau, Bâtiment sur parcelle voisine, Façade
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
 
 ## Rez-de-chaussée (Ground floor)
 Renvoie le rez-de-chaussé du bâtiment.
