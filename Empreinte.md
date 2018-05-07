@@ -127,8 +127,8 @@ Paramètres obligatoires: RAS
 
 Paramètres optionnels: RAS
 
-## Est partiellement aligné sur la bordure (Is partially aligned)
-Les façades du bâtiment situées en face des bordures (i.e. dont le projeté orthogonal sur les bordures est non vide) sont alignées par rapport aux bordures de la parcelle donnée en second argument sur une longueur qui est supérieure à X * longueur de la projection de l'empreinte sur la bordure.
+## Est alignée sur une portion de la façade (Is partially aligned)
+Les façades du bâtiment situées en face des bordures (i.e. dont le projeté orthogonal sur les bordures est non vide) sont alignées par rapport aux bordures de la parcelle donnée en second argument, sur une longueur qui est supérieure à X * longueur de la projection de l'empreinte sur la bordure.
 
 Type d'opérateur: Binaire
 
@@ -141,7 +141,7 @@ Paramètres obligatoires:
 
 Paramètres optionnels: RAS
 
-## Façades en retrait (Egdes are setback)
+## Façades en retrait (Edges are setback)
 Les façades, calculées avec les règles de prospect, sont en retrait maximal de Xm et retrait minimal de Ym par rapport à la bordure ou la ligne précisée en deuxième argument.
 Au moins un des deux paramètres doit être précisé.
 
@@ -158,9 +158,9 @@ Paramètres optionnels (au moins un):
 * Y - retrait minimal, Nombre, anglais: minSetback
 
 ## Est en retrait des axes des voies (Minimal setback from road axis)
-Le bâtiment est à plus de Xm des axes des routes 
+Le bâtiment est à plus de X m des axes des routes 
 
-Type d'opérateur: Unaire
+Type d'opérateur: Binaire
 
 Type de sortie: Booléen
 
