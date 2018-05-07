@@ -23,6 +23,7 @@
 - [Hauteur Maximale](wiki/Hauteur-Maximale)
 - [Ligne](wiki/Ligne)
 - [Liste](wiki/Liste)
+- [Message](wiki/Message)
 - [Niveau](wiki/Niveau)
 - [Nombre](wiki/Nombre)
 - [Objet géométrique](wiki/Objet-g%C3%A9om%C3%A9trique)
@@ -31,5 +32,3 @@
 - [Prescription graphique surfacique](wiki/Prescription-graphique-surfacique)
 - [Surface](wiki/Surface)
 - [Zonage](wiki/Zonage)
-
-
