@@ -27,8 +27,8 @@ Paramètres optionnels:
 - Une voie piétonne, Booléen
 - Un parc, Booléen
 
-## Largeur de voie (Road width)
-Si la bordure est publique renvoie la largeur de la voie et sinon renvoie 0.
+## Largeur max de la voie, pour bordure publique (Road width)
+Si la bordure est publique, renvoie la largeur de la voie. Sinon, renvoie 0.
 
 Type d'opérateur: Unaire
 
@@ -36,7 +36,8 @@ Type de sortie: Nombre
 
 Paramètres obligatoires: RAS
 
-Paramètres optionnels: RAS
+Paramètre optionnel:
+* Prendre la largeur minimale au lieu de la largeur maximale, Booléen
 
 ## Constitue un coin 
 Cet opérateur permet de discriminer les bordures publiques 
