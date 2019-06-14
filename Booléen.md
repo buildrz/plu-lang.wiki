@@ -3,58 +3,19 @@ Objet n'ayant que deux valeurs possibles : soit VRAI, soit FAUX
 
 # Opérateurs utilisables avec Booléen
 
-## ET (And)
+## ET (and)
 Si les deux arguments sont vrais, renvoie VRAI, renvoie FAUX sinon.
 
-Type d'opérateur: Binaire
+## OU (or)
 
-Type de sortie: Booléen
+Si l'un, l'autre **ou les deux** arguments sont VRAI, renvoie VRAI. Renvoie FAUX si les deux arguments sont FAUX.
 
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
-## OU (Or)
-
-Si au moins l'un des deux arguments est VRAI, renvoie VRAI. Renvoie FAUX si les deux arguments sont FAUX.
-
-Type d'opérateur: Binaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
-## Négation (Negation)
+## Négation (negation)
 Renvoie FAUX si l'argument est VRAI. Renvoie VRAI si l'argument est FAUX.
 
-Type d'opérateur: Unaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
 ## SI (IF)
-Si (Condition) (Alors) (Sinon)
-Si l'argument "Condition" est VRAI, renvoie la valeur de l'argument "Alors", sinon renvoie la valeur de "Sinon".
+Si [condition] Alors [instruction 1] Sinon [instruction 2]
 
-Danger: unique opérateur ternaire du language.
+Si l'argument "condition" est VRAI, renvoie la valeur de l'argument "Alors", sinon renvoie la valeur de "Sinon".
 
 "Sinon" est optionnel, il n'est pas nécessaire de le renseigner.
-
-Type d'opérateur: Ternaire
-
-Type de sortie: Booléen
-
-Paramètres obligatoires: RAS
-
-Paramètres optionnels: RAS
-
-## =
-https://github.com/buildrz/plu-lang/wiki/Nombre#-7
-
-## ≠
-https://github.com/buildrz/plu-lang/wiki/Nombre#-8
