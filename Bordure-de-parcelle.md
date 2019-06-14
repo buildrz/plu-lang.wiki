@@ -27,3 +27,10 @@ Renvoie la bordure constituant l'alignement opposé, ne fonctionne qu'avec les b
 
 ## Est occupé par des bâtiments alignés (borderOccupiedByBuildings)
 Permet de définir sur quelles proportions maximale et minimale la bordure doit être occupée par des bâtiments alignés pour que l'argument renvoie VRAI.
+
+## Longueur totale (lineLength)
+Renvoie la longueur de la bordure ou de la somme des bordures d'une liste.
+
+⚠️ Lorsque _Longueur totale_ est appliqué à une liste de bordures, cet opérateur renvoie **la somme des longueurs des bordures**.
+
+Lorsque le règlement précise des conditions d'implantation différentes suivant que la longueur de la bordure publique est inférieure ou supérieure à 15 m par exemple, il est important **d'itérer sur la liste des limites publiques** pour appliquer _Longueur totale_ à chacun des éléments de cette liste, et non à l'ensemble de la liste. Dans le second cas, l'opérateur renverra la somme des longueurs des différentes bordures publiques, ce qui créera des problèmes sur les parcelles traversantes.
