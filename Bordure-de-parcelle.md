@@ -18,3 +18,12 @@ Utilisable uniquement dans un onglet "bordure", sur l'objet _La bordure_. Renvoi
 
 ## Est une bordure arrière (isBackBorder)
 Utilisable uniquement dans un onglet "bordure", sur l'objet _La bordure_. Renvoie VRAI si la bordure considérée est une bordure arrière.
+
+## Axe de la voie correspondante (pour bordure publique) (roadAxisOp)
+Renvoie l'axe de la voie correspondante, ne fonctionne qu'avec les bordures publiques.
+
+## Alignement opposé (pour bordure publique) (oppositePublicBorderOp)
+Renvoie la bordure constituant l'alignement opposé, ne fonctionne qu'avec les bordures publiques.
+
+## Est occupé par des bâtiments alignés (borderOccupiedByBuildings)
+Permet de définir sur quelles proportions maximale et minimale la bordure doit être occupée par des bâtiments alignés pour que l'argument renvoie VRAI.
