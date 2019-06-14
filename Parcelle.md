@@ -33,6 +33,11 @@ Permet de définir une bande de constructibilité définie par des tranches de m
 ## Bandes de constructibilité (constructibilityBands)
 La bande de constructibilité définie par sa profondeur min et max à partir de la limite publique.
 
+Cet opérateur peut être appliqué à différents objets : 
+
+* _Cette parcelle_ : dans ce cas la bande de constructibilité sera définie à partir des bordures publiques de la parcelle.
+* une bordure ou liste de bordures : dans ce cas la bande de constructibilité sera définie à partir des bordures considérées. Appliquer _Bandes de constructibilité_ à la liste des limites publiques revient au même que de l'appliquer à _Cette parcelle_ (donc autant l'appliquer à _Cette parcelle_, ce qui est le plus rapide).
+
 ## Bandes de constructibilité definie par document graphique (constructibilityBandsGraphicDoc)
 Permet de créer une bande de constructibilité à partir d'une prescription surfacique, et ainsi d'utiliser dans opérateurs qui ne sont pas utilisables avec des prescriptions graphiques, comme _CES est inférieur à CES maximal_ ou _Minimum surface espaces verts_.
 
